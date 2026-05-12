@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语六级仔细阅读高频词汇整理</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background:
+                radial-gradient(circle at top left, rgba(20, 184, 166, 0.18), transparent 32%),
+                linear-gradient(135deg, #f7fafc 0%, #eef2ff 48%, #f8fafc 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.94);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 18px;
+            box-shadow: 0 24px 70px rgba(15, 23, 42, 0.16);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #334155 0%, #2563eb 56%, #14b8a6 100%);
+            color: white;
+            padding: 42px 40px 36px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+        header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        .top-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+        }
+        .top-links a {
+            color: white;
+            text-decoration: none;
+            border: 1px solid rgba(255,255,255,0.48);
+            border-radius: 999px;
+            padding: 8px 16px;
+            font-weight: 700;
+            background: rgba(255,255,255,0.14);
+        }
+        .top-links a:hover {
+            background: rgba(255,255,255,0.24);
+        }
+        nav {
+            background: rgba(248, 250, 252, 0.96);
+            padding: 18px 40px;
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin: 0;
+        }
+        nav a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 36px;
+            text-decoration: none;
+            color: #334155;
+            padding: 8px 14px;
+            background: white;
+            border-radius: 999px;
+            font-size: 0.9em;
+            font-weight: 600;
+            transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+        }
+        nav a:hover,
+        nav a.active {
+            background: #2563eb;
+            color: white;
+            border-color: #2563eb;
+            box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+        }
+        nav a:hover {
+            transform: translateY(-2px);
+        }
+        main {
+            padding: 40px;
+            min-height: calc(100vh - 200px);
+        }
+        section {
+            margin-bottom: 34px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        body.single-view section {
+            display: none;
+        }
+        body.single-view section.is-visible {
+            display: block;
+            animation: fadeIn 0.18s ease-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        h2 {
+            color: #1d4ed8;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #14b8a6;
+        }
+        h3 {
+            color: #0f766e;
+            font-size: 1.4em;
+            margin: 25px 0 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background: #334155;
+            color: white;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        tr:hover {
+            background: #f8f9ff;
+        }
+        tr:nth-child(even) {
+            background: #fafbfc;
+        }
+        tr:nth-child(even):hover {
+            background: #f0f2ff;
+        }
+        ul, ol {
+            margin-left: 30px;
+            margin-top: 10px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #666;
+            border-top: 1px solid #eee;
+        }
+        .tip-box {
+            background: #ecfeff;
+            border-left: 4px solid #14b8a6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 0;
+                background: #f8fafc;
+                -webkit-text-size-adjust: 100%;
+            }
+            .container {
+                width: 100%;
+                min-height: 100vh;
+                border: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+            header {
+                padding: 24px 16px 18px;
+                text-align: left;
+            }
+            header h1 {
+                font-size: 1.45em;
+                line-height: 1.25;
+                margin-bottom: 8px;
+            }
+            header p {
+                font-size: 0.95em;
+            }
+            .top-links {
+                justify-content: flex-start;
+                gap: 8px;
+                margin-top: 16px;
+                overflow-x: auto;
+                flex-wrap: nowrap;
+                padding-bottom: 2px;
+                -webkit-overflow-scrolling: touch;
+            }
+            .top-links a {
+                flex: 0 0 auto;
+                padding: 7px 12px;
+                font-size: 0.86em;
+            }
+            nav {
+                top: 0;
+                padding: 10px 12px;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            nav ul {
+                width: max-content;
+                flex-wrap: nowrap;
+                gap: 8px;
+            }
+            nav a {
+                flex: 0 0 auto;
+                min-height: 34px;
+                font-size: 0.82em;
+                padding: 6px 11px;
+                box-shadow: none;
+            }
+            nav a:hover {
+                transform: none;
+            }
+            main {
+                padding: 16px 14px 22px;
+                min-height: auto;
+            }
+            section {
+                margin-bottom: 22px;
+                padding-bottom: 22px;
+            }
+            h2 {
+                font-size: 1.22em;
+                line-height: 1.35;
+                margin-bottom: 14px;
+                padding-bottom: 8px;
+            }
+            h3 {
+                font-size: 1.06em;
+                line-height: 1.35;
+                margin: 18px 0 10px;
+            }
+            p, li {
+                font-size: 0.96em;
+            }
+            ul, ol {
+                margin-left: 22px;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                width: 100%;
+                border-radius: 7px;
+                font-size: 0.86em;
+                -webkit-overflow-scrolling: touch;
+            }
+            th, td {
+                min-width: 112px;
+                padding: 9px 10px;
+                line-height: 1.45;
+            }
+            footer {
+                padding: 22px 16px;
+                font-size: 0.86em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 英语六级仔细阅读高频词汇整理</h1>
+            <p>CET-6 Reading Vocabulary Guide</p>
+            <div class="top-links">
+                <a href="index.html">首页</a>
+                <a href="six-ji.html">阅读词汇</a>
+                <a href="zuowen.html">作文模板</a>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a class="active" href="#all" data-target="all">全部</a></li>
+                <li><a href="#section1">观点态度</a></li>
+                <li><a href="#section2">原因结果</a></li>
+                <li><a href="#section3">转折对比</a></li>
+                <li><a href="#section4">研究实验</a></li>
+                <li><a href="#section5">社会问题</a></li>
+                <li><a href="#section6">教育学习</a></li>
+                <li><a href="#section7">科技发展</a></li>
+                <li><a href="#section8">心理认知</a></li>
+                <li><a href="#section9">环境生态</a></li>
+                <li><a href="#section10">经济商业</a></li>
+                <li><a href="#section11">常见动词</a></li>
+                <li><a href="#section12">常见形容词</a></li>
+                <li><a href="#section13">定位词</a></li>
+                <li><a href="#section14">题型关键词</a></li>
+                <li><a href="#section15">重点词组</a></li>
+                <li><a href="#section16">易混淆词</a></li>
+                <li><a href="#section17">做题提醒</a></li>
+                <li><a href="#section18">50 核心词</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <!-- 一、观点态度类高频词 -->
+            <section id="section1">
+                <h2>一、观点态度类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见含义</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>attitude</td><td>态度</td><td>作者/人物对某事的看法</td></tr>
+                        <tr><td>opinion</td><td>观点</td><td>某人的主张</td></tr>
+                        <tr><td>perspective</td><td>角度，观点</td><td>从某种角度看问题</td></tr>
+                        <tr><td>viewpoint</td><td>观点</td><td>和 opinion 类似</td></tr>
+                        <tr><td>stance</td><td>立场</td><td>对争议问题的态度</td></tr>
+                        <tr><td>concern</td><td>担忧；关注</td><td>常见于社会问题、科技问题</td></tr>
+                        <tr><td>skeptical</td><td>怀疑的</td><td>不完全相信</td></tr>
+                        <tr><td>optimistic</td><td>乐观的</td><td>对未来有信心</td></tr>
+                        <tr><td>pessimistic</td><td>悲观的</td><td>对未来不看好</td></tr>
+                        <tr><td>critical</td><td>批评的；关键的</td><td>既可表示"批判"，也可表示"重要"</td></tr>
+                        <tr><td>neutral</td><td>中立的</td><td>没有明显偏向</td></tr>
+                        <tr><td>objective</td><td>客观的</td><td>不带个人感情</td></tr>
+                        <tr><td>subjective</td><td>主观的</td><td>带个人感受</td></tr>
+                        <tr><td>favorable</td><td>支持的，有利的</td><td>态度积极</td></tr>
+                        <tr><td>negative</td><td>消极的，否定的</td><td>态度不支持</td></tr>
+                        <tr><td>doubtful</td><td>怀疑的</td><td>不确定、不相信</td></tr>
+                        <tr><td>supportive</td><td>支持的</td><td>表示赞成</td></tr>
+                        <tr><td>indifferent</td><td>漠不关心的</td><td>不在意</td></tr>
+                        <tr><td>approval</td><td>赞成</td><td>approve 的名词</td></tr>
+                        <tr><td>disapproval</td><td>不赞成</td><td>反对态度</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 二、原因结果类高频词 -->
+            <section id="section2">
+                <h2>二、原因结果类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中作用</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>cause</td><td>导致；原因</td><td>表示原因</td></tr>
+                        <tr><td>reason</td><td>原因</td><td>常见于 why 题</td></tr>
+                        <tr><td>factor</td><td>因素</td><td>影响结果的因素</td></tr>
+                        <tr><td>result</td><td>结果</td><td>表示后果</td></tr>
+                        <tr><td>consequence</td><td>后果</td><td>通常偏严重</td></tr>
+                        <tr><td>outcome</td><td>结果</td><td>中性表达</td></tr>
+                        <tr><td>effect</td><td>影响，效果</td><td>常考因果</td></tr>
+                        <tr><td>influence</td><td>影响</td><td>可作名词/动词</td></tr>
+                        <tr><td>impact</td><td>影响，冲击</td><td>比 influence 更强</td></tr>
+                        <tr><td>lead to</td><td>导致</td><td>高频因果短语</td></tr>
+                        <tr><td>result in</td><td>导致</td><td>后接结果</td></tr>
+                        <tr><td>result from</td><td>起因于</td><td>后接原因</td></tr>
+                        <tr><td>contribute to</td><td>促成，导致</td><td>常见于复杂原因</td></tr>
+                        <tr><td>account for</td><td>解释；占比</td><td>常考短语</td></tr>
+                        <tr><td>be responsible for</td><td>对……负责；导致</td><td>常见于原因分析</td></tr>
+                        <tr><td>due to</td><td>由于</td><td>后接原因</td></tr>
+                        <tr><td>because of</td><td>因为</td><td>后接名词</td></tr>
+                        <tr><td>therefore</td><td>因此</td><td>引出结果</td></tr>
+                        <tr><td>thus</td><td>因此</td><td>比 therefore 更正式</td></tr>
+                        <tr><td>hence</td><td>因此</td><td>正式表达</td></tr>
+                        <tr><td>as a result</td><td>结果</td><td>引出结果</td></tr>
+                        <tr><td>consequently</td><td>因此，所以</td><td>表示结果</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 三、转折对比类高频词 -->
+            <section id="section3">
+                <h2>三、转折对比类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中作用</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>however</td><td>然而</td><td><strong>后面常是重点</strong></td></tr>
+                        <tr><td>nevertheless</td><td>然而，不过</td><td>转折</td></tr>
+                        <tr><td>nonetheless</td><td>尽管如此</td><td>转折</td></tr>
+                        <tr><td>yet</td><td>然而</td><td>转折</td></tr>
+                        <tr><td>whereas</td><td>然而，而</td><td>对比两个对象</td></tr>
+                        <tr><td>while</td><td>然而；当……时</td><td>注意有对比含义</td></tr>
+                        <tr><td>in contrast</td><td>相反</td><td>强对比</td></tr>
+                        <tr><td>by contrast</td><td>相比之下</td><td>强对比</td></tr>
+                        <tr><td>on the contrary</td><td>相反</td><td>反驳前文</td></tr>
+                        <tr><td>on the other hand</td><td>另一方面</td><td>对比或补充</td></tr>
+                        <tr><td>unlike</td><td>不像</td><td>对比</td></tr>
+                        <tr><td>differ from</td><td>不同于</td><td>对比</td></tr>
+                        <tr><td>difference</td><td>差异</td><td>常考细节</td></tr>
+                        <tr><td>distinction</td><td>区别</td><td>较正式</td></tr>
+                        <tr><td>alternative</td><td>替代选择</td><td>常见于方案对比</td></tr>
+                        <tr><td>rather than</td><td>而不是</td><td>排除前者</td></tr>
+                        <tr><td>instead of</td><td>而不是</td><td>替代关系</td></tr>
+                        <tr><td>despite</td><td>尽管</td><td>后接名词</td></tr>
+                        <tr><td>although</td><td>尽管</td><td>后接句子</td></tr>
+                        <tr><td>even though</td><td>即使</td><td>让步关系</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 四、研究实验类高频词 -->
+            <section id="section4">
+                <h2>四、研究实验类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见场景</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>research</td><td>研究</td><td>科研类文章高频</td></tr>
+                        <tr><td>study</td><td>研究</td><td>可指一项研究</td></tr>
+                        <tr><td>survey</td><td>调查</td><td>问卷/民意调查</td></tr>
+                        <tr><td>experiment</td><td>实验</td><td>科学实验</td></tr>
+                        <tr><td>finding</td><td>研究发现</td><td>常考答案来源</td></tr>
+                        <tr><td>evidence</td><td>证据</td><td>支撑观点</td></tr>
+                        <tr><td>data</td><td>数据</td><td>研究依据</td></tr>
+                        <tr><td>statistics</td><td>统计数据</td><td>数字类信息</td></tr>
+                        <tr><td>analysis</td><td>分析</td><td>对数据/问题的分析</td></tr>
+                        <tr><td>conclusion</td><td>结论</td><td>文章或研究结论</td></tr>
+                        <tr><td>hypothesis</td><td>假设</td><td>科学研究假设</td></tr>
+                        <tr><td>theory</td><td>理论</td><td>科学/社会理论</td></tr>
+                        <tr><td>sample</td><td>样本</td><td>研究对象的一部分</td></tr>
+                        <tr><td>participant</td><td>参与者</td><td>实验/调查对象</td></tr>
+                        <tr><td>respondent</td><td>调查对象</td><td>回答问卷的人</td></tr>
+                        <tr><td>researcher</td><td>研究人员</td><td>做研究的人</td></tr>
+                        <tr><td>scientist</td><td>科学家</td><td>科研类常见</td></tr>
+                        <tr><td>expert</td><td>专家</td><td>权威观点来源</td></tr>
+                        <tr><td>indicate</td><td>表明</td><td>研究结果常用</td></tr>
+                        <tr><td>suggest</td><td>表明；建议</td><td>阅读里常表示"暗示/表明"</td></tr>
+                        <tr><td>reveal</td><td>揭示</td><td>揭示结果</td></tr>
+                        <tr><td>demonstrate</td><td>证明，展示</td><td>强调证据</td></tr>
+                        <tr><td>confirm</td><td>证实</td><td>证明为真</td></tr>
+                        <tr><td>challenge</td><td>质疑，挑战</td><td>推翻旧观点</td></tr>
+                        <tr><td>prove</td><td>证明</td><td>证明结论</td></tr>
+                        <tr><td>identify</td><td>识别，确定</td><td>找出问题/原因</td></tr>
+                        <tr><td>measure</td><td>测量</td><td>数据研究</td></tr>
+                        <tr><td>observe</td><td>观察</td><td>科学观察</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 五、社会问题类高频词 -->
+            <section id="section5">
+                <h2>五、社会问题类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见主题</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>society</td><td>社会</td><td>社会类文章</td></tr>
+                        <tr><td>social</td><td>社会的</td><td>修饰社会问题</td></tr>
+                        <tr><td>community</td><td>社区，群体</td><td>社会关系</td></tr>
+                        <tr><td>individual</td><td>个人</td><td>个人与社会对比</td></tr>
+                        <tr><td>population</td><td>人口</td><td>人口问题</td></tr>
+                        <tr><td>generation</td><td>一代人</td><td>年龄群体</td></tr>
+                        <tr><td>inequality</td><td>不平等</td><td>社会公平</td></tr>
+                        <tr><td>equality</td><td>平等</td><td>公平问题</td></tr>
+                        <tr><td>poverty</td><td>贫困</td><td>社会经济问题</td></tr>
+                        <tr><td>wealth</td><td>财富</td><td>经济差异</td></tr>
+                        <tr><td>income</td><td>收入</td><td>收入差距</td></tr>
+                        <tr><td>employment</td><td>就业</td><td>就业问题</td></tr>
+                        <tr><td>unemployment</td><td>失业</td><td>社会问题</td></tr>
+                        <tr><td>urban</td><td>城市的</td><td>城市发展</td></tr>
+                        <tr><td>rural</td><td>农村的</td><td>城乡对比</td></tr>
+                        <tr><td>migration</td><td>迁移，移民</td><td>人口流动</td></tr>
+                        <tr><td>diversity</td><td>多样性</td><td>文化/群体差异</td></tr>
+                        <tr><td>discrimination</td><td>歧视</td><td>社会公平</td></tr>
+                        <tr><td>minority</td><td>少数群体</td><td>社会群体</td></tr>
+                        <tr><td>welfare</td><td>福利</td><td>社会福利</td></tr>
+                        <tr><td>public</td><td>公共的</td><td>公共服务</td></tr>
+                        <tr><td>policy</td><td>政策</td><td>政府政策</td></tr>
+                        <tr><td>regulation</td><td>规定，监管</td><td>政策监管</td></tr>
+                        <tr><td>reform</td><td>改革</td><td>制度变化</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 六、教育学习类高频词 -->
+            <section id="section6">
+                <h2>六、教育学习类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见主题</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>education</td><td>教育</td><td>教育类文章</td></tr>
+                        <tr><td>academic</td><td>学术的</td><td>学业、学术</td></tr>
+                        <tr><td>curriculum</td><td>课程</td><td>学校课程</td></tr>
+                        <tr><td>course</td><td>课程</td><td>具体课程</td></tr>
+                        <tr><td>campus</td><td>校园</td><td>大学生活</td></tr>
+                        <tr><td>student</td><td>学生</td><td>教育主体</td></tr>
+                        <tr><td>teacher</td><td>老师</td><td>教育影响</td></tr>
+                        <tr><td>professor</td><td>教授</td><td>高校教师</td></tr>
+                        <tr><td>instruction</td><td>教学，指导</td><td>教育方式</td></tr>
+                        <tr><td>learning</td><td>学习</td><td>学习能力</td></tr>
+                        <tr><td>knowledge</td><td>知识</td><td>知识积累</td></tr>
+                        <tr><td>skill</td><td>技能</td><td>能力培养</td></tr>
+                        <tr><td>ability</td><td>能力</td><td>学习能力</td></tr>
+                        <tr><td>competence</td><td>能力，胜任力</td><td>较正式</td></tr>
+                        <tr><td>literacy</td><td>素养</td><td>digital literacy 数字素养</td></tr>
+                        <tr><td>critical thinking</td><td>批判性思维</td><td>教育类高频</td></tr>
+                        <tr><td>creativity</td><td>创造力</td><td>教育/科技类</td></tr>
+                        <tr><td>discipline</td><td>纪律；学科</td><td>注意一词多义</td></tr>
+                        <tr><td>self-discipline</td><td>自律</td><td>作文/阅读都常见</td></tr>
+                        <tr><td>motivation</td><td>动机</td><td>学习动力</td></tr>
+                        <tr><td>performance</td><td>表现，成绩</td><td>学业表现</td></tr>
+                        <tr><td>achievement</td><td>成就</td><td>学业/个人成就</td></tr>
+                        <tr><td>assessment</td><td>评估</td><td>教育评估</td></tr>
+                        <tr><td>evaluate</td><td>评估</td><td>判断效果</td></tr>
+                        <tr><td>cultivate</td><td>培养</td><td>培养能力/品质</td></tr>
+                        <tr><td>develop</td><td>发展，培养</td><td>高频动词</td></tr>
+                        <tr><td>acquire</td><td>获得</td><td>acquire knowledge 获取知识</td></tr>
+                        <tr><td>improve</td><td>提高</td><td>提高能力</td></tr>
+                        <tr><td>enhance</td><td>提升</td><td>比 improve 正式</td></tr>
+                        <tr><td>adapt to</td><td>适应</td><td>适应大学生活</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 七、科技发展类高频词 -->
+            <section id="section7">
+                <h2>七、科技发展类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见主题</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>technology</td><td>技术</td><td>科技类文章</td></tr>
+                        <tr><td>digital</td><td>数字的</td><td>数字时代</td></tr>
+                        <tr><td>artificial intelligence</td><td>人工智能</td><td>AI 主题</td></tr>
+                        <tr><td>automation</td><td>自动化</td><td>机器替代人</td></tr>
+                        <tr><td>robot</td><td>机器人</td><td>科技与就业</td></tr>
+                        <tr><td>algorithm</td><td>算法</td><td>AI/平台推荐</td></tr>
+                        <tr><td>device</td><td>设备</td><td>科技产品</td></tr>
+                        <tr><td>platform</td><td>平台</td><td>网络平台</td></tr>
+                        <tr><td>internet</td><td>互联网</td><td>网络主题</td></tr>
+                        <tr><td>online</td><td>在线的</td><td>网络行为</td></tr>
+                        <tr><td>social media</td><td>社交媒体</td><td>社交影响</td></tr>
+                        <tr><td>innovation</td><td>创新</td><td>科技发展</td></tr>
+                        <tr><td>invention</td><td>发明</td><td>新技术</td></tr>
+                        <tr><td>information</td><td>信息</td><td>信息时代</td></tr>
+                        <tr><td>data</td><td>数据</td><td>数据技术</td></tr>
+                        <tr><td>privacy</td><td>隐私</td><td>网络安全</td></tr>
+                        <tr><td>security</td><td>安全</td><td>数据/网络安全</td></tr>
+                        <tr><td>efficiency</td><td>效率</td><td>技术提升效率</td></tr>
+                        <tr><td>convenience</td><td>便利</td><td>科技带来便利</td></tr>
+                        <tr><td>access</td><td>获取；进入</td><td>access to information 获取信息</td></tr>
+                        <tr><td>virtual</td><td>虚拟的</td><td>virtual world 虚拟世界</td></tr>
+                        <tr><td>intelligent</td><td>智能的</td><td>智能技术</td></tr>
+                        <tr><td>advanced</td><td>先进的</td><td>先进技术</td></tr>
+                        <tr><td>transform</td><td>改变，转变</td><td>科技改变社会</td></tr>
+                        <tr><td>replace</td><td>替代</td><td>机器替代人</td></tr>
+                        <tr><td>threaten</td><td>威胁</td><td>科技风险</td></tr>
+                        <tr><td>benefit</td><td>使受益；好处</td><td>科技好处</td></tr>
+                        <tr><td>drawback</td><td>缺点</td><td>科技弊端</td></tr>
+                        <tr><td>risk</td><td>风险</td><td>技术风险</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 八、心理认知类高频词 -->
+            <section id="section8">
+                <h2>八、心理认知类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见主题</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>psychology</td><td>心理学</td><td>心理类文章</td></tr>
+                        <tr><td>mental</td><td>心理的，精神的</td><td>mental health</td></tr>
+                        <tr><td>emotion</td><td>情绪</td><td>情绪变化</td></tr>
+                        <tr><td>emotional</td><td>情绪的</td><td>情感影响</td></tr>
+                        <tr><td>stress</td><td>压力</td><td>学习/工作压力</td></tr>
+                        <tr><td>anxiety</td><td>焦虑</td><td>心理健康</td></tr>
+                        <tr><td>depression</td><td>抑郁</td><td>心理问题</td></tr>
+                        <tr><td>confidence</td><td>信心</td><td>自信</td></tr>
+                        <tr><td>self-esteem</td><td>自尊</td><td>心理状态</td></tr>
+                        <tr><td>motivation</td><td>动机</td><td>行为原因</td></tr>
+                        <tr><td>behavior</td><td>行为</td><td>行为研究</td></tr>
+                        <tr><td>habit</td><td>习惯</td><td>行为习惯</td></tr>
+                        <tr><td>attention</td><td>注意力</td><td>注意力经济</td></tr>
+                        <tr><td>focus</td><td>集中注意力</td><td>学习/工作</td></tr>
+                        <tr><td>distraction</td><td>分心</td><td>社交媒体影响</td></tr>
+                        <tr><td>memory</td><td>记忆</td><td>认知能力</td></tr>
+                        <tr><td>perception</td><td>感知，看法</td><td>对事物的理解</td></tr>
+                        <tr><td>awareness</td><td>意识</td><td>提高意识</td></tr>
+                        <tr><td>conscious</td><td>有意识的</td><td>认知</td></tr>
+                        <tr><td>unconscious</td><td>无意识的</td><td>心理学</td></tr>
+                        <tr><td>preference</td><td>偏好</td><td>选择倾向</td></tr>
+                        <tr><td>decision</td><td>决定</td><td>行为决策</td></tr>
+                        <tr><td>choice</td><td>选择</td><td>选择行为</td></tr>
+                        <tr><td>attitude</td><td>态度</td><td>心理倾向</td></tr>
+                        <tr><td>satisfaction</td><td>满意</td><td>满意度</td></tr>
+                        <tr><td>well-being</td><td>幸福感</td><td>心理健康常见</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 九、环境生态类高频词 -->
+            <section id="section9">
+                <h2>九、环境生态类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见主题</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>environment</td><td>环境</td><td>环境类文章</td></tr>
+                        <tr><td>environmental</td><td>环境的</td><td>environmental protection</td></tr>
+                        <tr><td>ecology</td><td>生态</td><td>生态系统</td></tr>
+                        <tr><td>ecological</td><td>生态的</td><td>生态保护</td></tr>
+                        <tr><td>climate</td><td>气候</td><td>气候变化</td></tr>
+                        <tr><td>climate change</td><td>气候变化</td><td>高频环保主题</td></tr>
+                        <tr><td>global warming</td><td>全球变暖</td><td>环境问题</td></tr>
+                        <tr><td>pollution</td><td>污染</td><td>水/空气污染</td></tr>
+                        <tr><td>pollutant</td><td>污染物</td><td>污染来源</td></tr>
+                        <tr><td>emission</td><td>排放</td><td>碳排放</td></tr>
+                        <tr><td>carbon</td><td>碳</td><td>carbon emission</td></tr>
+                        <tr><td>energy</td><td>能源</td><td>能源使用</td></tr>
+                        <tr><td>renewable energy</td><td>可再生能源</td><td>新能源</td></tr>
+                        <tr><td>resource</td><td>资源</td><td>自然资源</td></tr>
+                        <tr><td>waste</td><td>垃圾，浪费</td><td>垃圾/资源浪费</td></tr>
+                        <tr><td>recycle</td><td>回收</td><td>环保行为</td></tr>
+                        <tr><td>sustainable</td><td>可持续的</td><td>sustainable development</td></tr>
+                        <tr><td>conservation</td><td>保护，节约</td><td>环境保护</td></tr>
+                        <tr><td>biodiversity</td><td>生物多样性</td><td>生态主题</td></tr>
+                        <tr><td>species</td><td>物种</td><td>动植物</td></tr>
+                        <tr><td>habitat</td><td>栖息地</td><td>动物保护</td></tr>
+                        <tr><td>threaten</td><td>威胁</td><td>环境威胁</td></tr>
+                        <tr><td>damage</td><td>损害</td><td>环境破坏</td></tr>
+                        <tr><td>protect</td><td>保护</td><td>高频动词</td></tr>
+                        <tr><td>preserve</td><td>保护，保存</td><td>文化/环境均可</td></tr>
+                        <tr><td>reduce</td><td>减少</td><td>减少污染</td></tr>
+                        <tr><td>consume</td><td>消耗</td><td>消耗能源</td></tr>
+                        <tr><td>consumption</td><td>消费，消耗</td><td>能源/资源消耗</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 十、经济商业类高频词 -->
+            <section id="section10">
+                <h2>十、经济商业类高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>阅读中常见主题</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>economy</td><td>经济</td><td>经济发展</td></tr>
+                        <tr><td>economic</td><td>经济的</td><td>economic growth</td></tr>
+                        <tr><td>market</td><td>市场</td><td>市场变化</td></tr>
+                        <tr><td>business</td><td>商业</td><td>商业行为</td></tr>
+                        <tr><td>company</td><td>公司</td><td>企业</td></tr>
+                        <tr><td>industry</td><td>行业，工业</td><td>行业发展</td></tr>
+                        <tr><td>consumer</td><td>消费者</td><td>消费行为</td></tr>
+                        <tr><td>consumption</td><td>消费</td><td>消费趋势</td></tr>
+                        <tr><td>product</td><td>产品</td><td>商业产品</td></tr>
+                        <tr><td>service</td><td>服务</td><td>服务业</td></tr>
+                        <tr><td>profit</td><td>利润</td><td>企业目标</td></tr>
+                        <tr><td>cost</td><td>成本</td><td>经济成本</td></tr>
+                        <tr><td>price</td><td>价格</td><td>市场价格</td></tr>
+                        <tr><td>demand</td><td>需求</td><td>市场需求</td></tr>
+                        <tr><td>supply</td><td>供应</td><td>供给</td></tr>
+                        <tr><td>competition</td><td>竞争</td><td>市场竞争</td></tr>
+                        <tr><td>competitive</td><td>有竞争力的</td><td>竞争力</td></tr>
+                        <tr><td>investment</td><td>投资</td><td>经济发展</td></tr>
+                        <tr><td>labor</td><td>劳动力</td><td>就业市场</td></tr>
+                        <tr><td>productivity</td><td>生产率</td><td>工作效率</td></tr>
+                        <tr><td>efficiency</td><td>效率</td><td>企业效率</td></tr>
+                        <tr><td>growth</td><td>增长</td><td>经济增长</td></tr>
+                        <tr><td>decline</td><td>下降</td><td>经济下滑</td></tr>
+                        <tr><td>increase</td><td>增加</td><td>数据上升</td></tr>
+                        <tr><td>decrease</td><td>减少</td><td>数据下降</td></tr>
+                        <tr><td>expand</td><td>扩大</td><td>市场扩张</td></tr>
+                        <tr><td>reduce</td><td>减少</td><td>成本减少</td></tr>
+                        <tr><td>financial</td><td>金融的</td><td>financial system</td></tr>
+                        <tr><td>income</td><td>收入</td><td>收入水平</td></tr>
+                        <tr><td>revenue</td><td>收入，营收</td><td>公司收入</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 十一、常见动词高频词 -->
+            <section id="section11">
+                <h2>十一、常见动词高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th><th>常见搭配</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>improve</td><td>提高</td><td>improve efficiency</td></tr>
+                        <tr><td>enhance</td><td>提升</td><td>enhance ability</td></tr>
+                        <tr><td>promote</td><td>促进</td><td>promote development</td></tr>
+                        <tr><td>increase</td><td>增加</td><td>increase awareness</td></tr>
+                        <tr><td>reduce</td><td>减少</td><td>reduce pollution</td></tr>
+                        <tr><td>decline</td><td>下降</td><td>decline rapidly</td></tr>
+                        <tr><td>maintain</td><td>维持</td><td>maintain balance</td></tr>
+                        <tr><td>achieve</td><td>实现</td><td>achieve success</td></tr>
+                        <tr><td>obtain</td><td>获得</td><td>obtain information</td></tr>
+                        <tr><td>acquire</td><td>获得</td><td>acquire knowledge</td></tr>
+                        <tr><td>provide</td><td>提供</td><td>provide support</td></tr>
+                        <tr><td>require</td><td>要求</td><td>require effort</td></tr>
+                        <tr><td>involve</td><td>涉及</td><td>involve many factors</td></tr>
+                        <tr><td>include</td><td>包括</td><td>include several aspects</td></tr>
+                        <tr><td>affect</td><td>影响</td><td>affect people's lives</td></tr>
+                        <tr><td>influence</td><td>影响</td><td>influence behavior</td></tr>
+                        <tr><td>determine</td><td>决定</td><td>determine the result</td></tr>
+                        <tr><td>reflect</td><td>反映</td><td>reflect social changes</td></tr>
+                        <tr><td>reveal</td><td>揭示</td><td>reveal the truth</td></tr>
+                        <tr><td>indicate</td><td>表明</td><td>indicate a trend</td></tr>
+                        <tr><td>suggest</td><td>表明；建议</td><td>suggest that...</td></tr>
+                        <tr><td>emphasize</td><td>强调</td><td>emphasize importance</td></tr>
+                        <tr><td>focus on</td><td>关注</td><td>focus on education</td></tr>
+                        <tr><td>rely on</td><td>依赖</td><td>rely on technology</td></tr>
+                        <tr><td>depend on</td><td>取决于</td><td>depend on context</td></tr>
+                        <tr><td>adapt to</td><td>适应</td><td>adapt to changes</td></tr>
+                        <tr><td>cope with</td><td>应对</td><td>cope with pressure</td></tr>
+                        <tr><td>deal with</td><td>处理</td><td>deal with problems</td></tr>
+                        <tr><td>contribute to</td><td>促成</td><td>contribute to success</td></tr>
+                        <tr><td>lead to</td><td>导致</td><td>lead to problems</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 十二、常见形容词高频词 -->
+            <section id="section12">
+                <h2>十二、常见形容词高频词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词</th><th>中文意思</th><th>常见搭配</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>significant</td><td>重要的，显著的</td><td>significant change</td></tr>
+                        <tr><td>important</td><td>重要的</td><td>important role</td></tr>
+                        <tr><td>essential</td><td>必要的，重要的</td><td>essential skill</td></tr>
+                        <tr><td>crucial</td><td>关键的</td><td>crucial factor</td></tr>
+                        <tr><td>critical</td><td>关键的；批判的</td><td>critical thinking</td></tr>
+                        <tr><td>major</td><td>主要的</td><td>major reason</td></tr>
+                        <tr><td>minor</td><td>次要的</td><td>minor problem</td></tr>
+                        <tr><td>obvious</td><td>明显的</td><td>obvious difference</td></tr>
+                        <tr><td>effective</td><td>有效的</td><td>effective measure</td></tr>
+                        <tr><td>efficient</td><td>高效的</td><td>efficient method</td></tr>
+                        <tr><td>beneficial</td><td>有益的</td><td>beneficial to students</td></tr>
+                        <tr><td>harmful</td><td>有害的</td><td>harmful to health</td></tr>
+                        <tr><td>positive</td><td>积极的</td><td>positive effect</td></tr>
+                        <tr><td>negative</td><td>消极的</td><td>negative impact</td></tr>
+                        <tr><td>complex</td><td>复杂的</td><td>complex problem</td></tr>
+                        <tr><td>simple</td><td>简单的</td><td>simple solution</td></tr>
+                        <tr><td>common</td><td>常见的</td><td>common problem</td></tr>
+                        <tr><td>rare</td><td>稀少的</td><td>rare case</td></tr>
+                        <tr><td>traditional</td><td>传统的</td><td>traditional culture</td></tr>
+                        <tr><td>modern</td><td>现代的</td><td>modern society</td></tr>
+                        <tr><td>advanced</td><td>先进的</td><td>advanced technology</td></tr>
+                        <tr><td>convenient</td><td>方便的</td><td>convenient service</td></tr>
+                        <tr><td>responsible</td><td>有责任的</td><td>responsible citizen</td></tr>
+                        <tr><td>independent</td><td>独立的</td><td>independent learning</td></tr>
+                        <tr><td>valuable</td><td>有价值的</td><td>valuable experience</td></tr>
+                        <tr><td>practical</td><td>实际的</td><td>practical solution</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 十三、阅读题常见定位词 -->
+            <section id="section13">
+                <h2>十三、阅读题常见定位词</h2>
+
+                <h3>1. 表示原因</h3>
+                <ul>
+                    <li>because | because of | since | as</li>
+                    <li>due to | owing to</li>
+                    <li>result from | be caused by | be responsible for</li>
+                </ul>
+
+                <h3>2. 表示结果</h3>
+                <ul>
+                    <li>therefore | thus | hence</li>
+                    <li>as a result | consequently</li>
+                    <li>lead to | result in | cause | bring about</li>
+                </ul>
+
+                <h3>3. 表示转折</h3>
+                <ul>
+                    <li>but | however | nevertheless | nonetheless | yet</li>
+                    <li>although | though | despite | in spite of</li>
+                    <li>on the contrary</li>
+                </ul>
+
+                <h3>4. 表示递进</h3>
+                <ul>
+                    <li>moreover | furthermore | besides</li>
+                    <li>in addition | additionally</li>
+                    <li>what is more | more importantly</li>
+                </ul>
+
+                <h3>5. 表示举例</h3>
+                <ul>
+                    <li>for example | for instance</li>
+                    <li>such as | like | including</li>
+                    <li>take ... as an example</li>
+                </ul>
+
+                <h3>6. 表示总结</h3>
+                <ul>
+                    <li>in conclusion | in short | in brief</li>
+                    <li>overall | to sum up | in general</li>
+                </ul>
+            </section>
+
+            <!-- 十四、仔细阅读常见题型关键词 -->
+            <section id="section14">
+                <h2>十四、仔细阅读常见题型关键词</h2>
+
+                <h3>1. 主旨题</h3>
+                <p><strong>常见问法：</strong></p>
+                <ul>
+                    <li>What is the passage mainly about?</li>
+                    <li>What is the main idea of the passage?</li>
+                    <li>What does the author mainly discuss?</li>
+                </ul>
+                <div class="tip-box">
+                    <strong>解题重点：</strong>
+                    <ul>
+                        <li>看文章首段</li>
+                        <li>看每段首句</li>
+                        <li>看结尾总结</li>
+                        <li>不要选过细的选项</li>
+                    </ul>
+                </div>
+
+                <h3>2. 细节题</h3>
+                <p><strong>常见问法：</strong></p>
+                <ul>
+                    <li>According to the passage, ...</li>
+                    <li>What does the author say about ...?</li>
+                    <li>What can we learn from paragraph ...?</li>
+                </ul>
+                <div class="tip-box">
+                    <strong>解题重点：</strong>
+                    <ul>
+                        <li>根据题干关键词回原文定位</li>
+                        <li>注意同义替换</li>
+                        <li>不要凭印象选</li>
+                    </ul>
+                </div>
+
+                <h3>3. 推理题</h3>
+                <p><strong>常见问法：</strong></p>
+                <ul>
+                    <li>What can be inferred from the passage?</li>
+                    <li>What does the author imply?</li>
+                    <li>What can we learn from ...?</li>
+                </ul>
+                <div class="tip-box">
+                    <strong>解题重点：</strong>
+                    <ul>
+                        <li>答案不能太绝对</li>
+                        <li>必须基于原文信息</li>
+                        <li>注意作者态度</li>
+                    </ul>
+                </div>
+
+                <h3>4. 词义题</h3>
+                <p><strong>常见问法：</strong></p>
+                <ul>
+                    <li>The word "..." most probably means ...</li>
+                    <li>The phrase "..." refers to ...</li>
+                </ul>
+                <div class="tip-box">
+                    <strong>解题重点：</strong>
+                    <ul>
+                        <li>看上下文</li>
+                        <li>看前后转折、解释、举例</li>
+                        <li>不要只看单词本身意思</li>
+                    </ul>
+                </div>
+
+                <h3>5. 态度题</h3>
+                <p><strong>常见问法：</strong></p>
+                <ul>
+                    <li>What is the author's attitude toward ...?</li>
+                    <li>How does the author feel about ...?</li>
+                </ul>
+                <p><strong>常见答案词：</strong></p>
+                <ul>
+                    <li>positive 积极的 | negative 消极的 | neutral 中立的</li>
+                    <li>skeptical 怀疑的 | critical 批评的 | supportive 支持的</li>
+                    <li>optimistic 乐观的 | pessimistic 悲观的 | indifferent 漠不关心的</li>
+                </ul>
+            </section>
+
+            <!-- 十五、六级仔细阅读重点记忆词组 -->
+            <section id="section15">
+                <h2>十五、六级仔细阅读重点记忆词组</h2>
+                <table>
+                    <thead>
+                        <tr><th>词组</th><th>中文意思</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>play an important role in</td><td>在……中发挥重要作用</td></tr>
+                        <tr><td>have an impact on</td><td>对……有影响</td></tr>
+                        <tr><td>have access to</td><td>有机会使用/获得</td></tr>
+                        <tr><td>be exposed to</td><td>接触到</td></tr>
+                        <tr><td>be aware of</td><td>意识到</td></tr>
+                        <tr><td>be concerned about</td><td>担心，关注</td></tr>
+                        <tr><td>be responsible for</td><td>对……负责；导致</td></tr>
+                        <tr><td>be likely to</td><td>可能</td></tr>
+                        <tr><td>be unlikely to</td><td>不太可能</td></tr>
+                        <tr><td>be associated with</td><td>与……有关</td></tr>
+                        <tr><td>be related to</td><td>与……相关</td></tr>
+                        <tr><td>be linked to</td><td>与……相关</td></tr>
+                        <tr><td>be beneficial to</td><td>对……有益</td></tr>
+                        <tr><td>be harmful to</td><td>对……有害</td></tr>
+                        <tr><td>be dependent on</td><td>依赖于</td></tr>
+                        <tr><td>take advantage of</td><td>利用</td></tr>
+                        <tr><td>take into account</td><td>考虑到</td></tr>
+                        <tr><td>pay attention to</td><td>注意</td></tr>
+                        <tr><td>attach importance to</td><td>重视</td></tr>
+                        <tr><td>put emphasis on</td><td>强调</td></tr>
+                        <tr><td>make a contribution to</td><td>对……作出贡献</td></tr>
+                        <tr><td>make efforts to</td><td>努力做</td></tr>
+                        <tr><td>deal with</td><td>处理，应对</td></tr>
+                        <tr><td>cope with</td><td>应对</td></tr>
+                        <tr><td>adapt to</td><td>适应</td></tr>
+                        <tr><td>result in</td><td>导致</td></tr>
+                        <tr><td>result from</td><td>起因于</td></tr>
+                        <tr><td>contribute to</td><td>促成，有助于</td></tr>
+                        <tr><td>account for</td><td>解释；占比</td></tr>
+                        <tr><td>focus on</td><td>关注</td></tr>
+                        <tr><td>rely on</td><td>依赖</td></tr>
+                        <tr><td>depend on</td><td>取决于</td></tr>
+                        <tr><td>lead to</td><td>导致</td></tr>
+                        <tr><td>prevent ... from</td><td>阻止……</td></tr>
+                        <tr><td>protect ... from</td><td>保护……免受</td></tr>
+                        <tr><td>distinguish ... from</td><td>区分……和……</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 十六、阅读中容易混淆的词 -->
+            <section id="section16">
+                <h2>十六、阅读中容易混淆的词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词</th><th>容易误解</th><th>正确理解</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>critical</td><td>批评的</td><td>也可以表示"关键的"</td></tr>
+                        <tr><td>issue</td><td>发行</td><td>更多时候表示"问题"</td></tr>
+                        <tr><td>subject</td><td>科目</td><td>也可表示"对象；使遭受"</td></tr>
+                        <tr><td>address</td><td>地址</td><td>也可表示"处理问题"</td></tr>
+                        <tr><td>discipline</td><td>纪律</td><td>也可表示"学科；自律"</td></tr>
+                        <tr><td>novel</td><td>小说</td><td>也可表示"新颖的"</td></tr>
+                        <tr><td>complex</td><td>复杂的</td><td>不是"复合体"时也常作形容词</td></tr>
+                        <tr><td>available</td><td>可获得的</td><td>不是"有空"一种意思</td></tr>
+                        <tr><td>considerable</td><td>相当大的</td><td>不是"可以考虑的"</td></tr>
+                        <tr><td>conduct</td><td>行为</td><td>也可表示"进行研究"</td></tr>
+                        <tr><td>current</td><td>当前的</td><td>也可表示"水流、电流"</td></tr>
+                        <tr><td>fine</td><td>好的</td><td>也可表示"罚款"</td></tr>
+                        <tr><td>practice</td><td>练习</td><td>也可表示"做法，实践"</td></tr>
+                        <tr><td>raise</td><td>提高</td><td>也可表示"养育；提出问题"</td></tr>
+                        <tr><td>charge</td><td>收费</td><td>也可表示"负责；充电；指控"</td></tr>
+                        <tr><td>observe</td><td>观察</td><td>也可表示"遵守；庆祝"</td></tr>
+                        <tr><td>object</td><td>物体</td><td>也可作动词，表示"反对"</td></tr>
+                        <tr><td>present</td><td>礼物</td><td>也可表示"现在的；呈现"</td></tr>
+                        <tr><td>state</td><td>状态</td><td>也可表示"陈述；国家/州"</td></tr>
+                        <tr><td>approach</td><td>接近</td><td>也可表示"方法"</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 十七、阅读做题提醒 -->
+            <section id="section17">
+                <h2>十七、阅读做题提醒</h2>
+                <div class="tip-box">
+                    <ol>
+                        <li>仔细阅读不要逐字翻译，要抓主干。</li>
+                        <li>题干关键词要回原文定位。</li>
+                        <li>六级经常考同义替换，不一定原词复现。</li>
+                        <li><strong>转折词后面经常是重点。</strong></li>
+                        <li>选项太绝对时要谨慎，比如 always、never、completely。</li>
+                        <li>主旨题不要选太细的内容。</li>
+                        <li>推理题必须基于原文，不能脑补。</li>
+                        <li>态度题要看作者用词是积极还是消极。</li>
+                        <li>遇到长难句，先找主语、谓语、宾语。</li>
+                        <li>不认识的词，结合上下文判断大概含义。</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- 十八、最值得优先背的 50 个核心词 -->
+            <section id="section18">
+                <h2>十八、最值得优先背的 50 个核心词</h2>
+                <table>
+                    <thead>
+                        <tr><th>单词/短语</th><th>中文意思</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>influence</td><td>影响</td></tr>
+                        <tr><td>impact</td><td>影响，冲击</td></tr>
+                        <tr><td>consequence</td><td>后果</td></tr>
+                        <tr><td>factor</td><td>因素</td></tr>
+                        <tr><td>evidence</td><td>证据</td></tr>
+                        <tr><td>indicate</td><td>表明</td></tr>
+                        <tr><td>suggest</td><td>表明；建议</td></tr>
+                        <tr><td>reveal</td><td>揭示</td></tr>
+                        <tr><td>demonstrate</td><td>证明</td></tr>
+                        <tr><td>confirm</td><td>证实</td></tr>
+                        <tr><td>challenge</td><td>挑战；质疑</td></tr>
+                        <tr><td>contribute to</td><td>促成，有助于</td></tr>
+                        <tr><td>result in</td><td>导致</td></tr>
+                        <tr><td>result from</td><td>起因于</td></tr>
+                        <tr><td>account for</td><td>解释；占比</td></tr>
+                        <tr><td>despite</td><td>尽管</td></tr>
+                        <tr><td>whereas</td><td>然而</td></tr>
+                        <tr><td>nevertheless</td><td>然而，不过</td></tr>
+                        <tr><td>therefore</td><td>因此</td></tr>
+                        <tr><td>consequently</td><td>因此</td></tr>
+                        <tr><td>significant</td><td>重要的，显著的</td></tr>
+                        <tr><td>essential</td><td>必要的</td></tr>
+                        <tr><td>crucial</td><td>关键的</td></tr>
+                        <tr><td>critical</td><td>关键的；批判的</td></tr>
+                        <tr><td>effective</td><td>有效的</td></tr>
+                        <tr><td>efficient</td><td>高效的</td></tr>
+                        <tr><td>beneficial</td><td>有益的</td></tr>
+                        <tr><td>harmful</td><td>有害的</td></tr>
+                        <tr><td>complex</td><td>复杂的</td></tr>
+                        <tr><td>sustainable</td><td>可持续的</td></tr>
+                        <tr><td>awareness</td><td>意识</td></tr>
+                        <tr><td>behavior</td><td>行为</td></tr>
+                        <tr><td>attitude</td><td>态度</td></tr>
+                        <tr><td>motivation</td><td>动机</td></tr>
+                        <tr><td>preference</td><td>偏好</td></tr>
+                        <tr><td>perception</td><td>感知，看法</td></tr>
+                        <tr><td>concern</td><td>担忧；关注</td></tr>
+                        <tr><td>skeptical</td><td>怀疑的</td></tr>
+                        <tr><td>optimistic</td><td>乐观的</td></tr>
+                        <tr><td>pessimistic</td><td>悲观的</td></tr>
+                        <tr><td>objective</td><td>客观的</td></tr>
+                        <tr><td>subjective</td><td>主观的</td></tr>
+                        <tr><td>acquire</td><td>获得</td></tr>
+                        <tr><td>enhance</td><td>提升</td></tr>
+                        <tr><td>maintain</td><td>维持</td></tr>
+                        <tr><td>adapt to</td><td>适应</td></tr>
+                        <tr><td>cope with</td><td>应对</td></tr>
+                        <tr><td>rely on</td><td>依赖</td></tr>
+                        <tr><td>be associated with</td><td>与……有关</td></tr>
+                        <tr><td>take into account</td><td>考虑到</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>📖 英语六级仔细阅读高频词汇整理 | Good luck with your CET-6 exam!</p>
+        </footer>
+    </div>
+    <script>
+        const navLinks = Array.from(document.querySelectorAll("nav a"));
+        const sections = Array.from(document.querySelectorAll("main section"));
+
+        function showSection(targetId, updateUrl = true) {
+            const showAll = targetId === "all";
+
+            document.body.classList.toggle("single-view", !showAll);
+            sections.forEach((section) => {
+                section.classList.toggle("is-visible", showAll || section.id === targetId);
+            });
+            navLinks.forEach((link) => {
+                const linkTarget = link.dataset.target || link.getAttribute("href").slice(1);
+                link.classList.toggle("active", linkTarget === targetId);
+            });
+
+            if (updateUrl) {
+                const nextHash = showAll ? location.pathname : `#${targetId}`;
+                history.replaceState(null, "", nextHash);
+            }
+
+            window.scrollTo(0, 0);
+        }
+
+        navLinks.forEach((link) => {
+            link.addEventListener("click", (event) => {
+                event.preventDefault();
+                const targetId = link.dataset.target || link.getAttribute("href").slice(1);
+                showSection(targetId);
+            });
+        });
+
+        const initialTarget = location.hash.replace("#", "");
+        if (sections.some((section) => section.id === initialTarget)) {
+            showSection(initialTarget, false);
+        }
+    </script>
+</body>
+</html>

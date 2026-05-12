@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语六级备考资料</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+            color: #172033;
+            background:
+                radial-gradient(circle at 16% 8%, rgba(20, 184, 166, 0.18), transparent 28%),
+                radial-gradient(circle at 84% 12%, rgba(244, 114, 182, 0.16), transparent 30%),
+                linear-gradient(135deg, #f8fafc 0%, #eef2ff 48%, #fff7ed 100%);
+            padding: 24px;
+        }
+        .page {
+            max-width: 1120px;
+            margin: 0 auto;
+            min-height: calc(100vh - 48px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 28px;
+        }
+        header {
+            padding: 18px 0;
+        }
+        .eyebrow {
+            color: #0f766e;
+            font-size: 0.95rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+        h1 {
+            max-width: 760px;
+            font-size: clamp(2.2rem, 5vw, 4.5rem);
+            line-height: 1.06;
+            letter-spacing: 0;
+            color: #0f172a;
+        }
+        .subtitle {
+            max-width: 680px;
+            margin-top: 18px;
+            color: #475569;
+            font-size: 1.08rem;
+            line-height: 1.8;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+        .card {
+            position: relative;
+            min-height: 250px;
+            padding: 28px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: white;
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.16);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 30px 76px rgba(15, 23, 42, 0.22);
+        }
+        .card.reading {
+            background: linear-gradient(135deg, #334155 0%, #2563eb 58%, #14b8a6 100%);
+        }
+        .card.writing {
+            background: linear-gradient(135deg, #7c2d12 0%, #be123c 56%, #0f766e 100%);
+        }
+        .card::after {
+            content: "";
+            position: absolute;
+            right: -70px;
+            bottom: -70px;
+            width: 210px;
+            height: 210px;
+            border: 36px solid rgba(255, 255, 255, 0.16);
+            border-radius: 50%;
+        }
+        .card span {
+            position: relative;
+            z-index: 1;
+            display: inline-flex;
+            margin-bottom: 42px;
+            padding: 7px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            font-weight: 800;
+            font-size: 0.88rem;
+        }
+        .card h2 {
+            position: relative;
+            z-index: 1;
+            font-size: 2rem;
+            margin-bottom: 12px;
+            letter-spacing: 0;
+        }
+        .card p {
+            position: relative;
+            z-index: 1;
+            max-width: 430px;
+            color: rgba(255, 255, 255, 0.86);
+            line-height: 1.75;
+        }
+        footer {
+            color: #64748b;
+            font-size: 0.92rem;
+        }
+        @media (max-width: 760px) {
+            body {
+                padding: 0;
+                background: #f8fafc;
+                -webkit-text-size-adjust: 100%;
+            }
+            .page {
+                min-height: 100vh;
+                justify-content: flex-start;
+                gap: 18px;
+                padding: 24px 14px 20px;
+            }
+            header {
+                padding: 0;
+            }
+            .eyebrow {
+                font-size: 0.82rem;
+                margin-bottom: 8px;
+            }
+            h1 {
+                font-size: 2rem;
+                line-height: 1.15;
+                max-width: 100%;
+            }
+            .subtitle {
+                margin-top: 12px;
+                font-size: 0.96rem;
+                line-height: 1.65;
+            }
+            .cards {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            .card {
+                min-height: 172px;
+                padding: 20px;
+                border-radius: 12px;
+                box-shadow: 0 16px 38px rgba(15, 23, 42, 0.14);
+            }
+            .card:hover {
+                transform: none;
+            }
+            .card::after {
+                right: -82px;
+                bottom: -86px;
+                width: 178px;
+                height: 178px;
+                border-width: 28px;
+            }
+            .card span {
+                margin-bottom: 24px;
+                padding: 6px 10px;
+                font-size: 0.78rem;
+            }
+            .card h2 {
+                font-size: 1.55rem;
+                margin-bottom: 8px;
+            }
+            .card p {
+                font-size: 0.94rem;
+                line-height: 1.58;
+            }
+            footer {
+                font-size: 0.8rem;
+                line-height: 1.5;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <div class="eyebrow">CET-6 Study Desk</div>
+            <h1>英语六级阅读和作文备考资料</h1>
+            <p class="subtitle">把高频词汇、阅读定位词、作文模板和万能表达分开放好，点击模块后进入对应页面，再按分类快速查看。</p>
+        </header>
+
+        <main class="cards">
+            <a class="card reading" href="six-ji.html">
+                <span>Reading</span>
+                <h2>阅读词汇</h2>
+                <p>六级仔细阅读高频词、定位词、题型关键词和做题提醒，适合刷题前快速复盘。</p>
+            </a>
+            <a class="card writing" href="zuowen.html">
+                <span>Writing</span>
+                <h2>作文模板</h2>
+                <p>九大高频作文主题、英文模板、中文翻译、替换表达和考前套用方法。</p>
+            </a>
+        </main>
+
+        <footer>部署时把这三个文件放在同一个站点目录：index.html、six-ji.html、zuowen.html。</footer>
+    </div>
+</body>
+</html>
